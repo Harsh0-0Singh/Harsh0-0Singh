@@ -1,5 +1,7 @@
-<h1 align="center">Hi 👋, I'm Harsh</h1>
+<h1 align="center">Hi 👋, I'm Harsh Singh</h1>
 <h3 align="center">A passionate fullstack developer from India</h3>
+
+- 📫 How to reach me **harshsingh9hrs@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
